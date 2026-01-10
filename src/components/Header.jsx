@@ -4,7 +4,7 @@ import { motion } from "motion/react"
 
 const Header = () => {
   return (
-    <header className='min-h-screen mb-4 bg-cover bg-center flex items-center w-full overflow-hidden' style={{backgroundImage: "url('./public/header_img.png')"}} id='header'>
+    <header className='min-h-screen mb-4 bg-cover bg-center flex items-center w-full overflow-hidden' style={{backgroundImage: "url('/public/header_img.png')"}} id='header'>
         <Navbar />
 
         <motion.div
