@@ -100,4 +100,3 @@ export const projectsData = [
     }
 ];
 
-export default header_img
