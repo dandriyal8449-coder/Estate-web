@@ -99,3 +99,5 @@ export const projectsData = [
         text: "From the very first meeting, they understood my vision and helped me find the perfect property. Their attention to detail and commitment to client satisfaction is unmatched."
     }
 ];
+
+export default header_img
